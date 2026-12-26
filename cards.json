@@ -1,0 +1,10 @@
+{
+ "header": {
+  "X-HackerOne-Research": "ivani123"
+ },
+ "category": "/language:javascript-typescript",
+ "tool": {
+  "shade": "CodeQL",
+  "bulb": "other-tool"
+ }
+}
